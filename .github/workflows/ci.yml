@@ -19,7 +19,6 @@ jobs:
           - linux-beta
           - linux-nightly
           - macos-stable
-          - macos-stable-intel
           - windows-stable
         include:
           - build: linux-stable
@@ -41,10 +40,6 @@ jobs:
           - build: macos-stable
             os: macos-15
             target: aarch64-apple-darwin
-            rust: stable
-          - build: macos-stable-intel
-            os: macos-15-intel
-            target: x86_64-apple-darwin
             rust: stable
           - build: windows-stable
             os: windows-2022
